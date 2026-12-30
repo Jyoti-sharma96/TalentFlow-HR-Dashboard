@@ -1,0 +1,9 @@
+application_id,candidate_name,department,job_role,source,recruiter_id,applied_date,screening_date,interview_date,offer_date,hire_date,final_stage,outcome,expected_salary,offered_salary,quarantine_reason
+APP00001,Meera Gupta,Sales,Sales Executive,LinkedIn,REC01,2025-02-01,2020-01-01,,,,Screening,Rejected,72400,,duplicate application_id
+APP00002,Meera Mehta,Research & Development,Research Scientist,Agency,REC10,2024-09-20,2020-01-01,2024-10-05,,,Offer,Rejected,35500,,duplicate application_id
+APP00003,Varun Reddy,Research & Development,Manager,LinkedIn,REC04,2025-10-06,2020-01-01,,,,Interview,Withdrawn,202400,,duplicate application_id
+APP00004,Amit Iyer,Sales,Manager,LinkedIn,REC08,2025-02-20,2020-01-01,,,,Screening,Rejected,214700,,duplicate application_id
+APP00005,Sneha Rao,Research & Development,Research Director,,REC03,2024-01-16,,,,,Screening,Rejected,180700,,duplicate application_id
+APP00006,Aditya Singh,Research & Development,Manager,,REC12,2025-05-06,2025-05-12,,,,Interview,Rejected,234200,,duplicate application_id
+APP00007,Sanjay Yadav,Research & Development,Healthcare Representative,,REC13,2025-10-13,2025-10-16,,,,Interview,Rejected,81500,,duplicate application_id
+APP00008,Shreya Nair,Research & Development,Laboratory Technician,,REC07,2025-08-01,2025-08-05,2025-08-15,,,Offer,Withdrawn,32600,,duplicate application_id
