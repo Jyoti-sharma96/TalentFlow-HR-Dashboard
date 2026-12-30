@@ -1,5 +1,11 @@
 # TalentFlow — HR Dashboard
 
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL%20Star%20Schema-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI%20%2F%20DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![HR Analytics](https://img.shields.io/badge/HR%20Analytics-0E6E6E?style=for-the-badge)
+
+</div>
+
 **Interactive HR funnel and attrition analytics dashboard** built on the IBM HR
 Analytics Employee Attrition dataset (1,470 employees) joined with a 5,000-record
 applicant tracking (ATS) funnel. A dark-theme, formal corporate dashboard with
